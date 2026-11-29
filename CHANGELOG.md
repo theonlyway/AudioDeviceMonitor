@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.11] - 2026-11-29
+### :wrench: Chores
+- [`533fe59`](https://github.com/theonlyway/AudioDeviceMonitor/commit/533fe59422d18520c8ec0d0c3291c96d45a04fe7) - **config**: migrate config renovate.json *(commit by [@renovate[bot]](https://github.com/apps/renovate))*
+
+
 ## [1.5.10] - 2026-06-19
 ### :wrench: Chores
 - [`fe0b46c`](https://github.com/theonlyway/AudioDeviceMonitor/commit/fe0b46c1ed6a9e52974215ef87e199cb51969493) - **deps**: update go dependencies to v0.43.0 *(PR [#30](https://github.com/theonlyway/AudioDeviceMonitor/pull/30) by [@renovate[bot]](https://github.com/apps/renovate))*
@@ -171,3 +176,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.5.8]: https://github.com/theonlyway/AudioDeviceMonitor/compare/1.5.7...1.5.8
 [1.5.9]: https://github.com/theonlyway/AudioDeviceMonitor/compare/1.5.8...1.5.9
 [1.5.10]: https://github.com/theonlyway/AudioDeviceMonitor/compare/1.5.9...1.5.10
+[1.5.11]: https://github.com/theonlyway/AudioDeviceMonitor/compare/1.5.10...1.5.11
